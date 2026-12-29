@@ -428,7 +428,7 @@ class EFxatanLMS(AlgoBase):
 
     def update(self, w, e, r_buf, _x_buf, mu):
         u = self._uopt(float(e))
-        sub_scaled_inplace(w, r_buf, -mu * u, self._tmp)
+        sub_scaled_inplace(w, r_buf, mu * u, self._tmp)
         return w, EMPTY
 
 class NSS_EFxatanLMS(AlgoBase):
